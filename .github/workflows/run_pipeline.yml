@@ -1,0 +1,15 @@
+name: Run pipeline
+
+on:
+  schedule:
+    - cron: "0 12 * * *" # Run at 12:00 UTC every day
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - run: uv run python main.py
