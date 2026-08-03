@@ -6,8 +6,9 @@ import pandas as pd
 
 
 base_url = "https://docs.google.com/spreadsheets/d/19wbEykEbtL2E-e4XarAWT83O7shUmlzQ5QmcsGVPo9g"
-endpoint = "/export"
-params = {"format": "xlsx"}
+# Use Google Sheets export endpoint with a param to set format as xlsx
+endpoint = ""
+params = {"": ""}
 
 SOURCE_URL = requests.Request("GET", base_url + endpoint, params=params).prepare().url
 
@@ -23,12 +24,14 @@ def file_hash(file_path):
 def run_ingest(bronze_dir, ingestion_log_csv):
     Path(bronze_dir).mkdir(parents=True, exist_ok=True)
 
-    workbook = pd.read_excel(SOURCE_URL, sheet_name=None)
+    # Use pandas to read the Excel file with sheet_name=None to get all sheets
+    # workbook =
 
     ingestion_records = []
     total_raw_records = 0
 
-    for sheet_name, sheet in workbook.items():
+    # Complete this for loop to iterate over the workbook dictionary items
+    for __________, _____ in ________._____():
         output_file = Path(bronze_dir) / f"{sheet_name}.csv"
         sheet.to_csv(output_file, index=False)
 
@@ -43,11 +46,13 @@ def run_ingest(bronze_dir, ingestion_log_csv):
             "silver_status": "pending",
             "silver_notes": "",
         }
-        ingestion_records.append(ingestion_record)
+        ingestion_records.______(ingestion_record)
 
         total_raw_records += sheet.shape[0]
 
-    metadata_df = pd.DataFrame(ingestion_records)
+    # Convert the list of dictionary ingestion_record items
+    # to a pandas DataFrame
+    metadata_df = 
     metadata_df.to_csv(ingestion_log_csv, index=False)
 
     print(f"ingest: wrote {total_raw_records} total rows to CSVs in {bronze_dir}")

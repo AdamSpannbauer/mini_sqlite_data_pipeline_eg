@@ -9,7 +9,9 @@ def run_clean(ingestion_log_csv, silver_csv):
     # Read and filter to just successful bronze files
     log = pd.read_csv(ingestion_log_csv)
     log["silver_notes"] = log["silver_notes"].fillna("").astype(str)
-    successful_files = log[log["bronze_status"] == "success"].copy()
+
+    # Filter to just successful bronze files
+    successful_files = 
 
     # Check for duplicate hashes
     duplicate_hashes = successful_files["hash"].duplicated(keep=False)

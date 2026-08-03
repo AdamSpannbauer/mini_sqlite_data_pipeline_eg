@@ -1,9 +1,4 @@
-import os
-import sqlalchemy
-
-from pipeline_steps.ingest import run_ingest
-from pipeline_steps.clean import run_clean
-from pipeline_steps.load_sqlite import run_load
+# imports:
 
 # If you get lost to where you are
 print("Running in work directory:", os.getcwd())
@@ -34,7 +29,3 @@ def main():
         sql_engine=engine,
         if_exists="replace",
     )
-
-
-if __name__ == "__main__":
-    main()
