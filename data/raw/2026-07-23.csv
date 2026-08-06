@@ -1,0 +1,13 @@
+checkout_id,item_id,item_type,item_name,borrower_role,checkout_date,due_date,status,condition_out
+CO1061,EQ014,laptop,Dell Latitude 5440,staff,2026-07-20,2026-07-23,checked_out,good
+CO1062,EQ022,camera,Canon Rebel T7,student,2026-07-19,2026-07-23,checked_out,excellent
+CO1063,EQ031,projector,Epson PowerLite 982W,student,2026-07-23,2026-07-28,returned,good
+CO1064,EQ008,microphone,Blue Yeti USB Mic,faculty,2026-07-22,2026-07-28,checked_out,good
+CO1065,EQ019,tablet,iPad Air,staff,2026-07-21,2026-07-24,checked_out,fair
+CO1066,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-20,2026-07-24,checked_out,good
+CO1067,EQ033,laptop,MacBook Air M2,student,2026-07-19,2026-07-24,checked_out,excellent
+CO1068,EQ041,camera,Sony ZV-1,faculty,2026-07-23,2026-07-29,returned,good
+CO1069,EQ052,tripod,Manfrotto Compact,staff,2026-07-22,2026-07-25,checked_out,good
+CO1070,EQ060,recorder,Zoom H1n,student,2026-07-21,2026-07-25,checked_out,fair
+CO1071,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-20,2026-07-25,checked_out,good
+CO1072,EQ083,adapter,USB-C Multiport Adapter,faculty,2026-07-19,2026-07-25,checked_out,excellent

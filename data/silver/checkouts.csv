@@ -1,0 +1,208 @@
+checkout_id,item_id,item_type,item_name,borrower_role,checkout_date,due_date,status,condition_out,source_file,duplicate_checkout_id
+CO1001,EQ014,laptop,Dell Latitude 5440,student,2026-07-20,2026-07-23,returned,good,data/raw/2026-07-20.csv,False
+CO1002,EQ022,camera,Canon Rebel T7,student,2026-07-19,2026-07-23,checked_out,good,data/raw/2026-07-20.csv,False
+CO1003,EQ031,projector,Epson PowerLite 982W,faculty,2026-07-18,2026-07-23,checked_out,fair,data/raw/2026-07-20.csv,False
+CO1004,EQ008,microphone,Blue Yeti USB Mic,staff,2026-07-17,2026-07-23,checked_out,good,data/raw/2026-07-20.csv,False
+CO1005,EQ019,tablet,iPad Air,student,2026-07-16,2026-07-19,checked_out,excellent,data/raw/2026-07-20.csv,False
+CO1006,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-20,2026-07-24,returned,good,data/raw/2026-07-20.csv,False
+CO1007,EQ033,laptop,MacBook Air M2,faculty,2026-07-19,2026-07-24,checked_out,good,data/raw/2026-07-20.csv,False
+CO1008,EQ041,camera,Sony ZV-1,staff,2026-07-18,2026-07-24,checked_out,fair,data/raw/2026-07-20.csv,False
+CO1009,EQ052,tripod,Manfrotto Compact,student,2026-07-17,2026-07-20,checked_out,good,data/raw/2026-07-20.csv,False
+CO1010,EQ060,recorder,Zoom H1n,student,2026-07-16,2026-07-20,checked_out,excellent,data/raw/2026-07-20.csv,False
+CO1011,EQ071,monitor,Dell 24 USB-C Monitor,faculty,2026-07-20,2026-07-25,returned,good,data/raw/2026-07-20.csv,False
+CO1012,EQ083,adapter,USB-C Multiport Adapter,staff,2026-07-19,2026-07-25,checked_out,good,data/raw/2026-07-20.csv,False
+CO1021,EQ014,laptop,Dell Latitude 5440,student,2026-07-20,2026-07-23,checked_out,good,data/raw/2026-07-21.csv,False
+CO1022,EQ022,camera,Canon Rebel T7,faculty,2026-07-19,2026-07-23,checked_out,fair,data/raw/2026-07-21.csv,False
+CO1023,EQ031,projector,Epson PowerLite 982W,staff,2026-07-18,2026-07-23,checked_out,good,data/raw/2026-07-21.csv,False
+CO1024,EQ008,microphone,Blue Yeti USB Mic,student,2026-07-17,2026-07-23,checked_out,excellent,data/raw/2026-07-21.csv,False
+CO1025,EQ019,tablet,iPad Air,student,2026-07-21,2026-07-24,returned,good,data/raw/2026-07-21.csv,False
+CO1026,EQ027,hotspot,Netgear Nighthawk M6,faculty,2026-07-20,2026-07-24,checked_out,good,data/raw/2026-07-21.csv,False
+CO1027,EQ033,laptop,MacBook Air M2,staff,2026-07-19,2026-07-24,checked_out,fair,data/raw/2026-07-21.csv,False
+CO1028,EQ041,camera,Sony ZV-1,student,2026-07-18,2026-07-24,checked_out,good,data/raw/2026-07-21.csv,False
+CO1029,EQ052,tripod,Manfrotto Compact,student,2026-07-17,2026-07-20,overdue,excellent,data/raw/2026-07-21.csv,False
+CO1030,EQ060,recorder,Zoom H1n,faculty,2026-07-21,2026-07-25,returned,good,data/raw/2026-07-21.csv,False
+CO1031,EQ071,monitor,Dell 24 USB-C Monitor,staff,2026-07-20,2026-07-25,checked_out,good,data/raw/2026-07-21.csv,False
+CO1032,EQ083,adapter,USB-C Multiport Adapter,student,2026-07-19,2026-07-25,checked_out,fair,data/raw/2026-07-21.csv,False
+CO1041,EQ014,laptop,Dell Latitude 5440,faculty,2026-07-20,2026-07-23,checked_out,fair,data/raw/2026-07-22.csv,False
+CO1042,EQ022,camera,Canon Rebel T7,staff,2026-07-19,2026-07-23,checked_out,good,data/raw/2026-07-22.csv,False
+CO1043,EQ031,projector,Epson PowerLite 982W,student,2026-07-18,2026-07-23,checked_out,excellent,data/raw/2026-07-22.csv,False
+CO1044,EQ008,microphone,Blue Yeti USB Mic,student,2026-07-22,2026-07-28,returned,good,data/raw/2026-07-22.csv,False
+CO1045,EQ019,tablet,iPad Air,faculty,2026-07-21,2026-07-24,checked_out,good,data/raw/2026-07-22.csv,False
+CO1046,EQ027,hotspot,Netgear Nighthawk M6,staff,2026-07-20,2026-07-24,checked_out,fair,data/raw/2026-07-22.csv,False
+CO1047,EQ033,laptop,MacBook Air M2,student,2026-07-19,2026-07-24,checked_out,good,data/raw/2026-07-22.csv,False
+CO1048,EQ041,camera,Sony ZV-1,student,2026-07-18,2026-07-24,checked_out,excellent,data/raw/2026-07-22.csv,False
+CO1049,EQ052,tripod,Manfrotto Compact,faculty,2026-07-22,2026-07-25,returned,good,data/raw/2026-07-22.csv,False
+CO1050,EQ060,recorder,Zoom H1n,staff,2026-07-21,2026-07-25,checked_out,good,data/raw/2026-07-22.csv,False
+CO1051,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-20,2026-07-25,checked_out,fair,data/raw/2026-07-22.csv,False
+CO1052,EQ083,adapter,USB-C Multiport Adapter,student,2026-07-19,2026-07-25,checked_out,good,data/raw/2026-07-22.csv,False
+CO1061,EQ014,laptop,Dell Latitude 5440,staff,2026-07-20,2026-07-23,checked_out,good,data/raw/2026-07-23.csv,False
+CO1062,EQ022,camera,Canon Rebel T7,student,2026-07-19,2026-07-23,checked_out,excellent,data/raw/2026-07-23.csv,False
+CO1063,EQ031,projector,Epson PowerLite 982W,student,2026-07-23,2026-07-28,returned,good,data/raw/2026-07-23.csv,False
+CO1064,EQ008,microphone,Blue Yeti USB Mic,faculty,2026-07-22,2026-07-28,checked_out,good,data/raw/2026-07-23.csv,False
+CO1065,EQ019,tablet,iPad Air,staff,2026-07-21,2026-07-24,checked_out,fair,data/raw/2026-07-23.csv,False
+CO1066,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-20,2026-07-24,checked_out,good,data/raw/2026-07-23.csv,False
+CO1067,EQ033,laptop,MacBook Air M2,student,2026-07-19,2026-07-24,checked_out,excellent,data/raw/2026-07-23.csv,False
+CO1068,EQ041,camera,Sony ZV-1,faculty,2026-07-23,2026-07-29,returned,good,data/raw/2026-07-23.csv,False
+CO1069,EQ052,tripod,Manfrotto Compact,staff,2026-07-22,2026-07-25,checked_out,good,data/raw/2026-07-23.csv,False
+CO1070,EQ060,recorder,Zoom H1n,student,2026-07-21,2026-07-25,checked_out,fair,data/raw/2026-07-23.csv,False
+CO1071,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-20,2026-07-25,checked_out,good,data/raw/2026-07-23.csv,False
+CO1072,EQ083,adapter,USB-C Multiport Adapter,faculty,2026-07-19,2026-07-25,checked_out,excellent,data/raw/2026-07-23.csv,False
+CO1081,EQ014,laptop,Dell Latitude 5440,student,2026-07-20,2026-07-23,checked_out,excellent,data/raw/2026-07-24.csv,False
+CO1082,EQ022,camera,Canon Rebel T7,student,2026-07-24,2026-07-28,returned,good,data/raw/2026-07-24.csv,False
+CO1083,EQ031,projector,Epson PowerLite 982W,faculty,2026-07-23,2026-07-28,checked_out,good,data/raw/2026-07-24.csv,False
+CO1084,EQ008,microphone,Blue Yeti USB Mic,staff,2026-07-22,2026-07-28,checked_out,fair,data/raw/2026-07-24.csv,False
+CO1085,EQ019,tablet,iPad Air,student,2026-07-21,2026-07-24,checked_out,good,data/raw/2026-07-24.csv,False
+CO1086,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-20,2026-07-24,checked_out,excellent,data/raw/2026-07-24.csv,False
+CO1087,EQ033,laptop,MacBook Air M2,faculty,2026-07-24,2026-07-29,returned,good,data/raw/2026-07-24.csv,False
+CO1088,EQ041,camera,Sony ZV-1,staff,2026-07-23,2026-07-29,checked_out,good,data/raw/2026-07-24.csv,False
+CO1089,EQ052,tripod,Manfrotto Compact,student,2026-07-22,2026-07-25,checked_out,fair,data/raw/2026-07-24.csv,False
+CO1090,EQ060,recorder,Zoom H1n,student,2026-07-21,2026-07-25,checked_out,good,data/raw/2026-07-24.csv,False
+CO1091,EQ071,monitor,Dell 24 USB-C Monitor,faculty,2026-07-20,2026-07-25,checked_out,excellent,data/raw/2026-07-24.csv,False
+CO1092,EQ083,adapter,USB-C Multiport Adapter,staff,2026-07-24,2026-07-30,returned,good,data/raw/2026-07-24.csv,False
+CO1179,EQ904,speaker,Portable PA Speaker,student,2026-07-24,2026-07-28,checked_out,good,data/raw/2026-07-24.csv,False
+CO1101,EQ014,laptop,Dell Latitude 5440,student,2026-07-25,2026-07-28,returned,good,data/raw/2026-07-25.csv,False
+CO1102,EQ022,camera,Canon Rebel T7,faculty,2026-07-24,2026-07-28,checked_out,good,data/raw/2026-07-25.csv,False
+CO1103,EQ031,projector,Epson PowerLite 982W,staff,2026-07-23,2026-07-28,checked_out,fair,data/raw/2026-07-25.csv,False
+CO1104,EQ008,microphone,Blue Yeti USB Mic,student,2026-07-22,2026-07-28,checked_out,good,data/raw/2026-07-25.csv,False
+CO1105,EQ019,tablet,iPad Air,student,2026-07-21,2026-07-24,overdue,excellent,data/raw/2026-07-25.csv,False
+CO1106,EQ027,hotspot,Netgear Nighthawk M6,faculty,2026-07-25,2026-07-29,returned,good,data/raw/2026-07-25.csv,False
+CO1107,EQ033,laptop,MacBook Air M2,staff,2026-07-24,2026-07-29,checked_out,good,data/raw/2026-07-25.csv,False
+CO1108,EQ041,camera,Sony ZV-1,student,2026-07-23,2026-07-29,checked_out,fair,data/raw/2026-07-25.csv,False
+CO1109,EQ052,tripod,Manfrotto Compact,student,2026-07-22,2026-07-25,checked_out,good,data/raw/2026-07-25.csv,False
+CO1110,EQ060,recorder,Zoom H1n,faculty,2026-07-21,2026-07-25,checked_out,excellent,data/raw/2026-07-25.csv,False
+CO1111,EQ071,monitor,Dell 24 USB-C Monitor,staff,2026-07-25,2026-07-30,returned,good,data/raw/2026-07-25.csv,False
+CO1112,EQ083,adapter,USB-C Multiport Adapter,student,2026-07-24,2026-07-30,checked_out,good,data/raw/2026-07-25.csv,False
+CO1161,EQ014,laptop,Dell Latitude 5440,student,2026-07-25,2026-07-28,checked_out,good,data/raw/2026-07-28.csv,False
+CO1162,EQ022,camera,Canon Rebel T7,student,2026-07-24,2026-07-28,checked_out,excellent,data/raw/2026-07-28.csv,False
+CO1163,EQ031,projector,Epson PowerLite 982W,faculty,2026-07-28,2026-08-02,returned,good,data/raw/2026-07-28.csv,False
+CO1164,EQ008,microphone,Blue Yeti USB Mic,staff,2026-07-27,2026-08-02,checked_out,good,data/raw/2026-07-28.csv,False
+CO1165,EQ019,tablet,iPad Air,student,2026-07-26,2026-07-29,checked_out,fair,data/raw/2026-07-28.csv,False
+CO1166,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-25,2026-07-29,checked_out,good,data/raw/2026-07-28.csv,False
+CO1167,EQ033,laptop,MacBook Air M2,faculty,2026-07-24,2026-07-29,checked_out,excellent,data/raw/2026-07-28.csv,False
+CO1168,EQ041,camera,Sony ZV-1,staff,2026-07-28,2026-08-03,returned,good,data/raw/2026-07-28.csv,False
+CO1169,EQ052,tripod,Manfrotto Compact,student,2026-07-27,2026-07-30,checked_out,good,data/raw/2026-07-28.csv,False
+CO1170,EQ060,recorder,Zoom H1n,student,2026-07-26,2026-07-30,checked_out,fair,data/raw/2026-07-28.csv,False
+CO1171,EQ071,monitor,Dell 24 USB-C Monitor,faculty,2026-07-25,2026-07-30,checked_out,good,data/raw/2026-07-28.csv,False
+CO1172,EQ083,adapter,USB-C Multiport Adapter,staff,2026-07-24,2026-07-30,checked_out,excellent,data/raw/2026-07-28.csv,False
+CO1181,EQ014,laptop,Dell Latitude 5440,student,2026-07-25,2026-07-28,overdue,excellent,data/raw/2026-07-29.csv,False
+CO1182,EQ022,camera,Canon Rebel T7,faculty,2026-07-29,2026-08-02,returned,good,data/raw/2026-07-29.csv,False
+CO1183,EQ031,projector,Epson PowerLite 982W,staff,2026-07-28,2026-08-02,checked_out,good,data/raw/2026-07-29.csv,False
+CO1184,EQ008,microphone,Blue Yeti USB Mic,student,2026-07-27,2026-08-02,checked_out,fair,data/raw/2026-07-29.csv,False
+CO1185,EQ019,tablet,iPad Air,student,2026-07-26,2026-07-29,checked_out,good,data/raw/2026-07-29.csv,False
+CO1186,EQ027,hotspot,Netgear Nighthawk M6,faculty,2026-07-25,2026-07-29,checked_out,excellent,data/raw/2026-07-29.csv,False
+CO1187,EQ033,laptop,MacBook Air M2,staff,2026-07-29,2026-08-03,returned,good,data/raw/2026-07-29.csv,False
+CO1188,EQ041,camera,Sony ZV-1,student,2026-07-28,2026-08-03,checked_out,good,data/raw/2026-07-29.csv,False
+CO1189,EQ052,tripod,Manfrotto Compact,student,2026-07-27,2026-07-30,checked_out,fair,data/raw/2026-07-29.csv,False
+CO1190,EQ060,recorder,Zoom H1n,faculty,2026-07-26,2026-07-30,checked_out,good,data/raw/2026-07-29.csv,False
+CO1191,EQ071,monitor,Dell 24 USB-C Monitor,staff,2026-07-25,2026-07-30,checked_out,excellent,data/raw/2026-07-29.csv,False
+CO1192,EQ083,adapter,USB-C Multiport Adapter,student,2026-07-29,2026-08-04,returned,good,data/raw/2026-07-29.csv,False
+CO1279,EQ909,speaker,Portable PA Speaker,student,2026-07-29,2026-08-02,checked_out,good,data/raw/2026-07-29.csv,False
+CO1201,EQ014,laptop,Dell Latitude 5440,faculty,2026-07-30,2026-08-02,returned,good,data/raw/2026-07-30.csv,False
+CO1202,EQ022,camera,Canon Rebel T7,staff,2026-07-29,2026-08-02,checked_out,good,data/raw/2026-07-30.csv,False
+CO1203,EQ031,projector,Epson PowerLite 982W,student,2026-07-28,2026-08-02,checked_out,fair,data/raw/2026-07-30.csv,False
+CO1204,EQ008,microphone,Blue Yeti USB Mic,student,2026-07-27,2026-08-02,checked_out,good,data/raw/2026-07-30.csv,False
+CO1205,EQ019,tablet,iPad Air,faculty,2026-07-26,2026-07-29,checked_out,excellent,data/raw/2026-07-30.csv,False
+CO1206,EQ027,hotspot,Netgear Nighthawk M6,staff,2026-07-30,2026-08-03,returned,good,data/raw/2026-07-30.csv,False
+CO1207,EQ033,laptop,MacBook Air M2,student,2026-07-29,2026-08-03,checked_out,good,data/raw/2026-07-30.csv,False
+CO1208,EQ041,camera,Sony ZV-1,student,2026-07-28,2026-08-03,checked_out,fair,data/raw/2026-07-30.csv,False
+CO1209,EQ052,tripod,Manfrotto Compact,faculty,2026-07-27,2026-07-30,checked_out,good,data/raw/2026-07-30.csv,False
+CO1210,EQ060,recorder,Zoom H1n,staff,2026-07-26,2026-07-30,checked_out,excellent,data/raw/2026-07-30.csv,False
+CO1211,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-30,2026-08-04,returned,good,data/raw/2026-07-30.csv,False
+CO1212,EQ083,adapter,USB-C Multiport Adapter,student,2026-07-29,2026-08-04,checked_out,good,data/raw/2026-07-30.csv,False
+CO1221,EQ014,laptop,Dell Latitude 5440,staff,2026-07-30,2026-08-02,checked_out,good,data/raw/2026-07-31.csv,False
+CO1222,EQ022,camera,Canon Rebel T7,student,2026-07-29,2026-08-02,checked_out,fair,data/raw/2026-07-31.csv,False
+CO1223,EQ031,projector,Epson PowerLite 982W,student,2026-07-28,2026-08-02,checked_out,good,data/raw/2026-07-31.csv,False
+CO1224,EQ008,microphone,Blue Yeti USB Mic,faculty,2026-07-27,2026-08-02,checked_out,,data/raw/2026-07-31.csv,False
+CO1225,EQ019,tablet,iPad Air,staff,2026-07-31,2026-08-03,returned,good,data/raw/2026-07-31.csv,False
+CO1226,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-30,2026-08-03,checked_out,good,data/raw/2026-07-31.csv,False
+CO1227,EQ033,laptop,MacBook Air M2,student,2026-07-29,2026-08-03,checked_out,fair,data/raw/2026-07-31.csv,False
+CO1228,EQ041,camera,Sony ZV-1,faculty,2026-07-28,2026-08-03,checked_out,good,data/raw/2026-07-31.csv,False
+CO1229,EQ052,tripod,Manfrotto Compact,staff,2026-07-27,2026-07-30,checked_out,excellent,data/raw/2026-07-31.csv,False
+CO1230,EQ060,recorder,Zoom H1n,student,2026-07-31,2026-08-04,returned,good,data/raw/2026-07-31.csv,False
+CO1231,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-30,2026-08-04,checked_out,good,data/raw/2026-07-31.csv,False
+CO1232,EQ083,adapter,USB-C Multiport Adapter,faculty,2026-07-29,2026-08-04,checked_out,fair,data/raw/2026-07-31.csv,False
+CO1241,EQ014,laptop,Dell Latitude 5440,student,2026-07-30,2026-08-02,checked_out,fair,data/raw/2026-08-01.csv,False
+CO1242,EQ022,camera,Canon Rebel T7,student,2026-07-29,2026-08-02,checked_out,good,data/raw/2026-08-01.csv,False
+CO1243,EQ031,projector,Epson PowerLite 982W,faculty,2026-07-28,2026-08-02,checked_out,excellent,data/raw/2026-08-01.csv,False
+CO1244,EQ008,microphone,Blue Yeti USB Mic,staff,2026-08-01,2026-08-07,returned,good,data/raw/2026-08-01.csv,False
+CO1245,EQ019,tablet,iPad Air,student,2026-07-31,2026-08-03,checked_out,good,data/raw/2026-08-01.csv,False
+CO1246,EQ027,hotspot,Netgear Nighthawk M6,student,2026-07-30,2026-08-03,checked_out,fair,data/raw/2026-08-01.csv,False
+CO1247,EQ033,laptop,MacBook Air M2,faculty,2026-07-29,2026-08-03,checked_out,good,data/raw/2026-08-01.csv,False
+CO1248,EQ041,camera,Sony ZV-1,staff,2026-07-28,2026-08-03,checked_out,excellent,data/raw/2026-08-01.csv,False
+CO1249,EQ052,tripod,Manfrotto Compact,student,2026-08-01,2026-08-04,returned,good,data/raw/2026-08-01.csv,False
+CO1250,EQ060,recorder,Zoom H1n,student,2026-07-31,2026-08-04,checked_out,good,data/raw/2026-08-01.csv,False
+CO1251,EQ071,monitor,Dell 24 USB-C Monitor,faculty,2026-07-30,2026-08-04,checked_out,fair,data/raw/2026-08-01.csv,False
+CO1252,EQ083,adapter,USB-C Multiport Adapter,staff,2026-07-29,2026-08-04,checked_out,good,data/raw/2026-08-01.csv,False
+CO1281,EQ014,laptop,Dell Latitude 5440,faculty,2026-07-30,2026-08-02,checked_out,excellent,data/raw/2026-08-03.csv,False
+CO1282,EQ022,camera,Canon Rebel T7,staff,2026-08-03,2026-08-07,returned,good,data/raw/2026-08-03.csv,False
+CO1283,EQ031,projector,Epson PowerLite 982W,student,2026-08-02,2026-08-07,checked_out,good,data/raw/2026-08-03.csv,False
+CO1284,EQ008,microphone,Blue Yeti USB Mic,student,2026-08-01,2026-08-07,checked_out,fair,data/raw/2026-08-03.csv,False
+CO1285,EQ019,tablet,iPad Air,faculty,2026-07-31,2026-08-03,checked_out,good,data/raw/2026-08-03.csv,False
+CO1286,EQ027,hotspot,Netgear Nighthawk M6,staff,2026-07-30,2026-08-03,checked_out,excellent,data/raw/2026-08-03.csv,False
+CO1287,EQ033,laptop,MacBook Air M2,student,2026-08-03,2026-08-08,returned,good,data/raw/2026-08-03.csv,False
+CO1288,EQ041,camera,Sony ZV-1,student,2026-08-02,2026-08-08,checked_out,good,data/raw/2026-08-03.csv,False
+CO1289,EQ052,tripod,Manfrotto Compact,faculty,2026-08-01,2026-08-04,checked_out,fair,data/raw/2026-08-03.csv,False
+CO1290,EQ060,recorder,Zoom H1n,staff,2026-07-31,2026-08-04,checked_out,good,data/raw/2026-08-03.csv,False
+CO1291,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-07-30,2026-08-04,checked_out,excellent,data/raw/2026-08-03.csv,False
+CO1292,EQ083,adapter,USB-C Multiport Adapter,student,2026-08-03,2026-08-09,returned,good,data/raw/2026-08-03.csv,False
+CO1379,EQ914,speaker,Portable PA Speaker,student,2026-08-03,2026-08-07,checked_out,good,data/raw/2026-08-03.csv,False
+CO1301,EQ014,laptop,Dell Latitude 5440,staff,2026-08-04,2026-08-07,returned,good,data/raw/2026-08-04.csv,False
+CO1302,EQ022,camera,Canon Rebel T7,student,2026-08-03,2026-08-07,checked_out,good,data/raw/2026-08-04.csv,False
+CO1303,EQ031,projector,Epson PowerLite 982W,student,2026-08-02,2026-08-07,checked_out,fair,data/raw/2026-08-04.csv,False
+CO1304,EQ008,microphone,Blue Yeti USB Mic,faculty,2026-08-01,2026-08-07,checked_out,good,data/raw/2026-08-04.csv,False
+CO1305,EQ019,tablet,iPad Air,staff,2026-07-31,2026-08-03,checked_out,excellent,data/raw/2026-08-04.csv,False
+CO1306,EQ027,hotspot,Netgear Nighthawk M6,student,2026-08-04,2026-08-08,returned,good,data/raw/2026-08-04.csv,False
+CO1307,EQ033,laptop,MacBook Air M2,student,2026-08-03,2026-08-08,checked_out,good,data/raw/2026-08-04.csv,False
+CO1308,EQ041,camera,Sony ZV-1,faculty,2026-08-02,2026-08-08,checked_out,fair,data/raw/2026-08-04.csv,False
+CO1309,EQ052,tripod,Manfrotto Compact,staff,2026-08-01,2026-08-04,checked_out,good,data/raw/2026-08-04.csv,False
+CO1310,EQ060,recorder,Zoom H1n,student,2026-07-31,2026-08-04,checked_out,excellent,data/raw/2026-08-04.csv,False
+CO1311,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-08-04,2026-08-09,returned,good,data/raw/2026-08-04.csv,False
+CO1312,EQ083,adapter,USB-C Multiport Adapter,faculty,2026-08-03,2026-08-09,checked_out,good,data/raw/2026-08-04.csv,False
+CO1321,EQ014,laptop,Dell Latitude 5440,student,2026-08-04,2026-08-07,checked_out,good,data/raw/2026-08-05.csv,False
+CO1322,EQ022,camera,Canon Rebel T7,student,2026-08-03,2026-08-07,checked_out,fair,data/raw/2026-08-05.csv,False
+CO1323,EQ031,projector,Epson PowerLite 982W,faculty,2026-08-02,2026-08-07,checked_out,good,data/raw/2026-08-05.csv,False
+CO1324,EQ008,microphone,Blue Yeti USB Mic,staff,2026-08-01,2026-08-07,checked_out,excellent,data/raw/2026-08-05.csv,False
+CO1325,EQ019,tablet,iPad Air,student,2026-08-05,2026-08-08,returned,good,data/raw/2026-08-05.csv,False
+CO1326,EQ027,hotspot,Netgear Nighthawk M6,student,2026-08-04,2026-08-08,checked_out,good,data/raw/2026-08-05.csv,False
+CO1327,EQ033,laptop,MacBook Air M2,faculty,2026-08-03,2026-08-08,checked_out,fair,data/raw/2026-08-05.csv,False
+CO1328,EQ041,camera,Sony ZV-1,staff,2026-08-02,2026-08-08,checked_out,good,data/raw/2026-08-05.csv,False
+CO1329,EQ052,tripod,Manfrotto Compact,student,2026-08-01,2026-08-04,overdue,excellent,data/raw/2026-08-05.csv,False
+CO1330,EQ060,recorder,Zoom H1n,student,2026-08-05,2026-08-09,returned,good,data/raw/2026-08-05.csv,False
+CO1331,EQ071,monitor,Dell 24 USB-C Monitor,faculty,2026-08-04,2026-08-09,checked_out,good,data/raw/2026-08-05.csv,False
+CO1332,EQ083,adapter,USB-C Multiport Adapter,staff,2026-08-03,2026-08-09,checked_out,fair,data/raw/2026-08-05.csv,False
+CO1341,EQ014,laptop,Dell Latitude 5440,student,2026-08-04,2026-08-07,checked_out,fair,data/raw/2026-08-06.csv,False
+CO1342,EQ022,camera,Canon Rebel T7,faculty,2026-08-03,2026-08-07,checked_out,good,data/raw/2026-08-06.csv,False
+CO1343,EQ031,projector,Epson PowerLite 982W,staff,2026-08-02,2026-08-07,checked_out,excellent,data/raw/2026-08-06.csv,False
+CO1344,EQ008,microphone,Blue Yeti USB Mic,student,2026-08-06,2026-08-12,returned,good,data/raw/2026-08-06.csv,False
+CO1345,EQ019,tablet,iPad Air,student,2026-08-05,2026-08-08,checked_out,good,data/raw/2026-08-06.csv,False
+CO1346,EQ027,hotspot,Netgear Nighthawk M6,faculty,2026-08-04,2026-08-08,checked_out,fair,data/raw/2026-08-06.csv,False
+CO1347,EQ033,laptop,MacBook Air M2,staff,2026-08-03,2026-08-08,checked_out,good,data/raw/2026-08-06.csv,False
+CO1348,EQ041,camera,Sony ZV-1,student,2026-08-02,2026-08-08,checked_out,excellent,data/raw/2026-08-06.csv,False
+CO1349,EQ052,tripod,Manfrotto Compact,student,2026-08-06,2026-08-09,returned,good,data/raw/2026-08-06.csv,False
+CO1350,EQ060,recorder,Zoom H1n,faculty,2026-08-05,2026-08-09,checked_out,good,data/raw/2026-08-06.csv,False
+CO1351,EQ071,monitor,Dell 24 USB-C Monitor,staff,2026-08-04,2026-08-09,checked_out,fair,data/raw/2026-08-06.csv,False
+CO1352,EQ083,adapter,USB-C Multiport Adapter,student,2026-08-03,2026-08-09,checked_out,good,data/raw/2026-08-06.csv,False
+CO1361,EQ014,laptop,Dell Latitude 5440,faculty,2026-08-04,2026-08-07,checked_out,good,data/raw/2026-08-07.csv,False
+CO1362,EQ022,camera,Canon Rebel T7,staff,2026-08-03,2026-08-07,checked_out,excellent,data/raw/2026-08-07.csv,False
+CO1363,EQ031,projector,Epson PowerLite 982W,student,2026-08-07,2026-08-12,returned,good,data/raw/2026-08-07.csv,False
+CO1364,EQ008,microphone,Blue Yeti USB Mic,student,2026-08-06,2026-08-12,checked_out,good,data/raw/2026-08-07.csv,False
+CO1365,EQ019,tablet,iPad Air,faculty,2026-08-05,2026-08-08,checked_out,fair,data/raw/2026-08-07.csv,False
+CO1366,EQ027,hotspot,Netgear Nighthawk M6,staff,2026-08-04,2026-08-08,checked_out,good,data/raw/2026-08-07.csv,False
+CO1367,EQ033,laptop,MacBook Air M2,student,2026-08-03,2026-08-08,checked_out,excellent,data/raw/2026-08-07.csv,False
+CO1368,EQ041,camera,Sony ZV-1,student,2026-08-07,2026-08-13,returned,good,data/raw/2026-08-07.csv,False
+CO1369,EQ052,tripod,Manfrotto Compact,faculty,2026-08-06,2026-08-09,checked_out,good,data/raw/2026-08-07.csv,False
+CO1370,EQ060,recorder,Zoom H1n,staff,2026-08-05,2026-08-09,checked_out,fair,data/raw/2026-08-07.csv,False
+CO1371,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-08-04,2026-08-09,checked_out,good,data/raw/2026-08-07.csv,False
+CO1372,EQ083,adapter,USB-C Multiport Adapter,student,2026-08-03,2026-08-09,checked_out,excellent,data/raw/2026-08-07.csv,False
+CO1381,EQ014,laptop,Dell Latitude 5440,staff,2026-08-04,2026-08-07,checked_out,excellent,data/raw/2026-08-08.csv,False
+CO1382,EQ022,camera,Canon Rebel T7,student,2026-08-08,2026-08-12,returned,good,data/raw/2026-08-08.csv,False
+CO1383,EQ031,projector,Epson PowerLite 982W,student,2026-08-07,2026-08-12,checked_out,good,data/raw/2026-08-08.csv,False
+CO1384,EQ008,microphone,Blue Yeti USB Mic,faculty,2026-08-06,2026-08-12,checked_out,fair,data/raw/2026-08-08.csv,False
+CO1385,EQ019,tablet,iPad Air,staff,2026-08-05,2026-08-08,checked_out,good,data/raw/2026-08-08.csv,False
+CO1386,EQ027,hotspot,Netgear Nighthawk M6,student,2026-08-04,2026-08-08,checked_out,excellent,data/raw/2026-08-08.csv,False
+CO1387,EQ033,laptop,MacBook Air M2,student,2026-08-08,2026-08-13,returned,good,data/raw/2026-08-08.csv,False
+CO1388,EQ041,camera,Sony ZV-1,faculty,2026-08-07,2026-08-13,checked_out,good,data/raw/2026-08-08.csv,False
+CO1389,EQ052,tripod,Manfrotto Compact,staff,2026-08-06,2026-08-09,checked_out,fair,data/raw/2026-08-08.csv,False
+CO1390,EQ060,recorder,Zoom H1n,student,2026-08-05,2026-08-09,checked_out,good,data/raw/2026-08-08.csv,False
+CO1391,EQ071,monitor,Dell 24 USB-C Monitor,student,2026-08-04,2026-08-09,checked_out,excellent,data/raw/2026-08-08.csv,False
+CO1392,EQ083,adapter,USB-C Multiport Adapter,faculty,2026-08-08,2026-08-14,returned,good,data/raw/2026-08-08.csv,False
